@@ -1,5 +1,12 @@
-## Hi there 👋
+Hey there, I am a Computing student in TU Dublin, I aspire to be a great software developer one day and I am committed to getting a bit better everyday, no matter what it is I am doing.
 
+Going to the gym, writing and learning anything about IT are obsessions of mine I do in my spare time.
+
+## Consider this:
+
+*“The main thing in life is to know your own mind.”*
+
+![snufkin](https://assets.moomin.com/uploads/2015/08/Snufkin_character_inspiration_BLOG-1280x671.png)
 <!--
 **pizzaguyapprentice/pizzaguyapprentice** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
